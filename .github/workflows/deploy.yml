@@ -18,7 +18,7 @@ jobs:
         with:
           node-version: '20'
       - name: Run tests
-        run: npm ci & npm test
+        run: npm ci && npm test
 
   build:
     needs: test
